@@ -1,6 +1,6 @@
 Welcome to the CS6232---Furniture-Rental-Project wiki!
 
-Purpose:
+**Purpose:**
 The purpose of this project is to apply the knowledge that have learned in DB I and DB II to the design and implementation of a database-driven application. Through this project, we gain familiarity with:
 * the process of database design and implementation 
 * different techniques in interacting with DBMSs in a programming language
