@@ -7,6 +7,9 @@ The purpose of this project is to apply the knowledge that have learned in DB I 
 * specifying queries in SQL DDL and DML,
 * using stored procedures when appropriate
 
-Group number:
+Group number: group 3
 
-Project Members:
+Project Members: Elnahry, Hussain 
+                 Opanuga, Olawale 
+                 Pandian, Anitha 
+                 Warren, Brendan 
