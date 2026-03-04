@@ -13,3 +13,19 @@ Project Members: Elnahry, Hussain
                  Opanuga, Olawale 
                  Pandian, Anitha 
                  Warren, Brendan 
+
+***
+## Product Backlog
+This document contains the prioritized user stories for the furniture rental system.
+
+[Download Product Backlog]()
+
+## Initial Mockups
+This document contains the initial mockups for the furniture rental system UI.
+
+[Download Mockups]()
+
+## Database Relational Schema
+This document contains the database relation schema for the furniture rental system.
+
+[Download Database Schema]()
