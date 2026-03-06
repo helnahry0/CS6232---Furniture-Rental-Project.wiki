@@ -9,10 +9,10 @@ The purpose of this project is to apply the knowledge that have learned in DB I 
 
 Group number: group 3
 
-Project Members: Elnahry, Hussain 
-                 Opanuga, Olawale 
-                 Pandian, Anitha 
-                 Warren, Brendan 
+Project Members: Elnahry Hussain,
+                 Opanuga Olawale, 
+                 Pandian Anitha,
+                 Warren Brendan 
 
 ***
 ## Product Backlog
