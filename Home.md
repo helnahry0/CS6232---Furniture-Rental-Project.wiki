@@ -18,14 +18,14 @@ Project Members: Elnahry Hussain,
 ## Product Backlog
 This document contains the prioritized user stories for the furniture rental system.
 
-[Download Product Backlog](https://github.com/helnahry0/CS6232---Furniture-Rental-Project/blob/main/UserStories.pdf)
+[Product Backlog](https://github.com/helnahry0/CS6232---Furniture-Rental-Project/blob/main/UserStories.pdf)
 
 ## Initial Mockups
 This document contains the initial mockups for the furniture rental system UI.
 
-[Download Mockups](https://github.com/helnahry0/CS6232---Furniture-Rental-Project/blob/main/UI%20Mockups.pdf)
+[Mockups](https://github.com/helnahry0/CS6232---Furniture-Rental-Project/blob/main/UI%20Mockups.pdf)
 
 ## Database Relational Schema
 This document contains the database relation schema for the furniture rental system.
 
-[Download Database Schema](https://github.com/helnahry0/CS6232---Furniture-Rental-Project/blob/main/DB%20Schema.pdf)
+[Database Schema](https://github.com/helnahry0/CS6232---Furniture-Rental-Project/blob/main/DB%20Schema.pdf)
