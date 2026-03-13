@@ -28,4 +28,4 @@ This document contains the initial mockups for the furniture rental system UI.
 ## Database Relational Schema
 This document contains the database relation schema for the furniture rental system.
 
-[Download Database Schema]()
+[Download Database Schema](https://github.com/helnahry0/CS6232---Furniture-Rental-Project/blob/main/DB%20Schema.pdf)
