@@ -18,7 +18,7 @@ Project Members: Elnahry Hussain,
 ## Product Backlog
 This document contains the prioritized user stories for the furniture rental system.
 
-[Download Product Backlog]()
+[Download Product Backlog](files/UserStories.pdf)
 
 ## Initial Mockups
 This document contains the initial mockups for the furniture rental system UI.
