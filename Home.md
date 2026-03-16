@@ -23,7 +23,7 @@ This document contains the prioritized user stories for the furniture rental sys
 ## Initial Mockups
 This document contains the initial mockups for the furniture rental system UI.
 
-[Mockups](https://github.com/helnahry0/CS6232---Furniture-Rental-Project/blob/main/UI%20Mockups.pdf)
+[Mockups](https://github.com/helnahry0/CS6232---Furniture-Rental-Project/blob/main/Mockups.pdf)
 
 ## Database Relational Schema
 This document contains the database relation schema for the furniture rental system.
